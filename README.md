@@ -1,4 +1,12 @@
+![Gorianne's PvP Macro](docs/banner.png)
+
 # Gorianne's PvP Macro
+
+[![Version](https://img.shields.io/badge/version-3.1.0-A81C24)](https://github.com/anastvzhia/gorianne-pvp-macro/releases)
+[![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-111113)]()
+[![License](https://img.shields.io/badge/license-MIT-A81C24)](LICENSE)
+[![Discord](https://img.shields.io/badge/Discord-join-5865F2)](https://discord.gg/cDQTRkpeJ)
+[![YouTube](https://img.shields.io/badge/YouTube-Gorianne-FF0000)](https://www.youtube.com/@Gorianne)
 
 A Blox Fruits PvP macro dashboard built on customtkinter.
 
