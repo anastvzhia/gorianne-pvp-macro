@@ -12,6 +12,14 @@ Blox Fruits PvP macro for the Gorianne community.
 - Dark dashboard UI with icon rail, quick search and beginner help markers
 - Portable config next to the exe, atomic saves, crash log, single instance
 
+## Reality check
+
+Nothing here is guaranteed to land every time. Combo timings are starting estimates:
+your ping, lag spikes, server performance and the opponent's Instinct all change the
+result. If a skill drops or the combo whiffs, tune the waits 25 ms at a time - and
+don't expect every combo to work on a bad connection. This is a macro helper, not a
+frame-perfect exploit.
+
 ## Requirements
 
 - Windows 10/11

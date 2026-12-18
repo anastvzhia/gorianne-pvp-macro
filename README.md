@@ -56,6 +56,12 @@ python -m PyInstaller --noconsole --onefile --uac-admin --icon=icon.ico --add-da
 The exe asks for administrator rights (`--uac-admin`) so synthetic input can
 reach an elevated Roblox process.
 
+## Screenshots
+
+| Combos | Presets | Settings |
+| --- | --- | --- |
+| ![Combos](docs/screens/combos.png) | ![Presets](docs/screens/presets.png) | ![Settings](docs/screens/settings.png) |
+
 ## Distribution & reliability
 
 - Config lives next to the exe when that folder is writable, otherwise in
