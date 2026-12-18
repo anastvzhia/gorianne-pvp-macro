@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# PyInstaller
+build/
+dist/
+*.spec.bak
+
+# App runtime files (never publish personal macros/settings)
+macros.json
+macros.json.bak
+macros.json.tmp
+gorianne.log
+gorianne.log.old
+crash.log
+*.bak
+
+# Test output
+ui_shots/

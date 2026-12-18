@@ -1,0 +1,28 @@
+Gorianne's PvP Macro - third-party notices
+==========================================
+
+The application code is MIT licensed (see LICENSE, (c) 2026 Gorianne).
+It uses these open-source components:
+
+MIT
+  customtkinter        (c) Tom Schimansky            https://github.com/TomSchimansky/CustomTkinter
+  keyboard             (c) BoppreH                   https://github.com/boppreh/keyboard
+  mss                  (c) Tony Saveski              https://github.com/BoboTiG/python-mss
+  Pillow               (c) Jeffrey A. Clark / Secret Labs   https://python-pillow.org  (HPND license)
+  ONNX Runtime         (c) Microsoft                 https://github.com/microsoft/onnxruntime
+  NumPy                (c) NumPy developers          https://numpy.org  (BSD-3-Clause)
+
+Apache License 2.0
+  RapidOCR             (c) RapidAI                   https://github.com/RapidAI/RapidOCR
+  ONNX model files     bundled with RapidOCR
+
+LGPL-3.0
+  pynput               (c) Moses Palmér              https://github.com/moses-palmer/pynput
+  pynput is used as an unmodified, dynamically imported Python library.
+  Its source is available from the upstream project above.
+
+Python itself: PSF License  https://www.python.org
+Roblox is a trademark of Roblox Corporation; this project is not affiliated
+with or endorsed by Roblox.
+
+Full license texts are available at the upstream project links above.

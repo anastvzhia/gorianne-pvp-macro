@@ -1,0 +1,6 @@
+customtkinter
+pynput
+keyboard
+pillow
+mss
+rapidocr-onnxruntime
